@@ -1,6 +1,6 @@
 import pandas as pd
 
-bolsa = pd.read_csv("/workspaces/taller-pandas-miercoles/data/adausd-2025-03-19-2025-03-20-m1.csv")
+bolsahjsdgf = pd.read_csv("/workspaces/taller-pandas-miercoles/data/adausd-2025-03-19-2025-03-20-m1.csv")
 
 bolsa.rename(columns={
     'timestamp': 'Fecha',
